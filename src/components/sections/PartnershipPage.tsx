@@ -260,17 +260,17 @@ export default function PartnershipPage({
                 <span className={META}>2026 / 01</span>
               </div>
 
-              <div className="relative z-10 flex flex-col items-center px-5 pt-[79px] text-center sm:pt-[77px]">
+              <div className="relative z-10 flex flex-col items-center px-4 pt-[79px] text-center sm:px-6 sm:pt-[77px]">
                 <p className={`${META} mb-3 flex items-center gap-2.5 text-[#ebd0ef] sm:mb-3.5`}>
                   <span className="h-px w-5 bg-[#c19bd1] sm:w-8" />
                   Officially joining forces
                   <span className="h-px w-5 bg-[#c19bd1] sm:w-8" />
                 </p>
 
-                <h1 id={titleId} className="font-display text-[clamp(2.25rem,9.9vw,8.25rem)] leading-[.88] font-extrabold tracking-[-.057em] uppercase">
+                <h1 id={titleId} className="max-w-full font-display text-[clamp(1.4rem,7.2vw,7rem)] leading-[.94] font-extrabold tracking-[-.05em] uppercase">
                   Partnership
                 </h1>
-                <p className="font-editorial text-[clamp(2.2rem,5.65vw,5.6rem)] leading-[.99] text-[#dcb5eb] italic">
+                <p className="font-editorial text-[clamp(1.35rem,5.2vw,5.2rem)] leading-[1.02] text-[#dcb5eb] italic">
                   Announcement
                 </p>
 
