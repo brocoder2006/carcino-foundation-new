@@ -4,10 +4,10 @@ import { useEffect, useRef } from "react";
 import styles from "./OurVisionSection.module.css";
 
 const IMAGES = [
-  "/1.jpeg",
-  "/2.jpg",
-  "/3.jpg",
-  "/img.jpeg",
+  "/images/showcase/1.jpeg",
+  "/images/showcase/2.jpg",
+  "/images/showcase/3.jpg",
+  "/images/showcase/img.jpeg",
 ];
 
 interface NoteItem {

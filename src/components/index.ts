@@ -12,6 +12,7 @@ export { default as CredibilityTestimonialsSection } from "./sections/Credibilit
 export { default as FounderQuoteSection } from "./sections/FounderQuoteSection";
 export { default as HappeningNow } from "./sections/HappeningNow";
 export { default as PodcastSection } from "./sections/PodcastSection";
+export { default as PartnershipPage } from "./sections/PartnershipPage";
 export { default as ContactFormSection } from "./sections/ContactFormSection";
 export { default as FooterSection } from "./sections/FooterSection";
 export { default as FeaturesSection } from "./sections/FeaturesSection";

@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import { Volume2, VolumeX } from "lucide-react";
-import { typewriterAudio } from "@/utils/typewriterAudio";
+import { typewriterAudio } from "@/lib/typewriterAudio";
 import "./AnimatedStory.css";
 
 type StorySlide = {

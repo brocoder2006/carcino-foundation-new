@@ -13,7 +13,7 @@ const credibilityTestimonials = [
     designation: "Senior Clinical Fellow, Clinical Oncology",
     testimonial: "Massive shoutout to The Carcino Foundation for allowing me to share my thoughts on cancer treatment today. It was indeed a pleasure to speak to the young bright and talented Rajannya Das and her team.",
     by: "Dr. Soirindhri Banerjee, Senior Clinical Fellow, Clinical Oncology",
-    imgSrc: "/soirindhri_banerjee_avatar.jpg",
+    imgSrc: "/images/press/soirindhri_banerjee_avatar.jpg",
     badge: "CLINICAL ONCOLOGY",
     badgeColor: "#CDA8E8",
     externalUrl: "https://oncodaily.com/voices/soirindhri-banerjee-563365"
@@ -44,7 +44,7 @@ const credibilityTestimonials = [
     designation: "Medical Oncologist & Clinical Researcher",
     testimonial: "Solid questions. Didn’t see that coming from you or your team. Left me awestruck.",
     by: "Dr. Aruni Ghose, Medical Oncologist & Clinical Researcher",
-    imgSrc: "/tcf-ribbon-clean.png",
+    imgSrc: "/images/brand/tcf-ribbon-clean.png",
     badge: "MEDICAL ONCOLOGY",
     badgeColor: "#CDA8E8"
   },
@@ -327,7 +327,7 @@ export default function CredibilityTestimonialsSection({
               {/* Image Preview Container */}
               <div className="my-3.5 relative rounded-2xl overflow-hidden border border-black/10 dark:border-white/10 shadow-md group-hover:shadow-lg transition-all duration-300 bg-white">
                 <img
-                  src="/oncodaily_feature.jpg"
+                  src="/images/press/oncodaily_feature.jpg"
                   alt="OncoDaily Feature: Soirindhri Banerjee Breaks Down the Complexities of Cancer Treatment – The Carcino Foundation"
                   className="w-full h-[220px] sm:h-[250px] object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
                 />

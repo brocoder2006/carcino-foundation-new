@@ -32,7 +32,7 @@ export default function FooterSection({ isLightMode = false }: FooterSectionProp
             <div className="flex items-center justify-center shrink-0 opacity-90 hover:opacity-100 transition-opacity">
               <div className="relative w-[100px] h-[120px] sm:w-[115px] sm:h-[135px] flex items-center justify-center">
                 <img
-                  src="/tcf-ribbon-clean.png"
+                  src="/images/brand/tcf-ribbon-clean.png"
                   alt="The Carcino Foundation Ribbon Logo"
                   className="w-full h-full object-contain filter drop-shadow-[0_4px_20px_rgba(152,117,193,0.35)]"
                 />

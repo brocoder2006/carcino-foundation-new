@@ -8,21 +8,38 @@ Welcome to **The Carcino Foundation** web platform codebase. This document outli
 
 ```text
 carcino-foundation-new/
-├── public/                 # Static assets (images, icons, vectors, fonts)
+├── docs/                   # Project documentation & audit reports
+│   ├── PROJECT_STRUCTURE.md
+│   └── SECURITY-AUDIT.md
+│
+├── public/                 # Static assets served from `/`
+│   ├── favicon.ico, icon*.png, apple-icon.png, favicon-32x32.png
+│   ├── llms.txt, llms-full.txt
 │   ├── assets/             # Core interactive assets (e.g. story backgrounds)
-│   ├── gallery/            # Visual gallery photos
-│   ├── images/             # Feature & editorial illustrations
+│   ├── images/
+│   │   ├── brand/          # Logos and ribbons
+│   │   ├── covers/         # Default article, podcast, and feature cover art
+│   │   ├── press/          # Press & testimonial media
+│   │   ├── showcase/       # Vision / parallax showcase photography
+│   │   └── team/           # Team member headshots
+│   ├── masks/              # CSS mask shapes
 │   ├── podcasts/           # Podcast episode covers
-│   └── fonts/              # Web font files
+│   ├── fonts/              # Web font files
+│   ├── for-you/            # Web fonts used by HappeningNow / gallery / stats
+│   ├── sounds/             # Typewriter & UI audio clips
+│   └── archive/            # Unreferenced legacy images & starter SVGs (kept for reference)
 │
 ├── src/
 │   ├── app/                # Next.js App Router (pages, layouts, and API routes)
-│   │   ├── (routes)/       # articles/, blogs/, gallery/, team/, privacy/, terms/, login/
-│   │   ├── api/            # Serverless API routes (contact, volunteers, partnerships, etc.)
+│   │   ├── (routes)/       # articles/, blogs/, gallery/, team/, privacy/, terms/, login/, demos/
+│   │   ├── api/            # Serverless API routes (contact, volunteers, partnerships, opportunities, cron)
 │   │   ├── layout.tsx      # Root HTML layout, SEO meta tags, Google Tag Manager & fonts
 │   │   ├── page.tsx        # Homepage / Landing page
 │   │   ├── robots.ts       # Dynamic robots.txt configuration for search engines
 │   │   └── sitemap.ts      # Dynamic sitemap.xml for Google indexing
+│   │
+│   ├── assets/             # ES-imported static assets bundled by Next.js
+│   │   └── gallery/        # Gallery photography imported directly into components
 │   │
 │   ├── components/         # Organized React UI components
 │   │   ├── sections/       # Full-page sections (Hero, Story, Carousel, About, FAQ, Footer)
@@ -31,20 +48,25 @@ carcino-foundation-new/
 │   │   ├── ui/             # Reusable primitives (Buttons, Badges, Tooltips, Animation wrappers)
 │   │   └── index.ts        # Central barrel export for clean imports across the app
 │   │
+│   ├── config/             # Site metadata & navigation configuration
 │   ├── context/            # React context state providers (AuthContext)
-│   ├── data/               # Static models, articles data, and constants
+│   ├── data/               # Static models, articles data, and team data
 │   ├── fonts/              # Local TTF/WOFF font definitions
-│   ├── lib/                # API clients & backend utilities
+│   ├── hooks/              # Reusable React hooks (media query, click outside, scroll)
+│   ├── lib/                # API clients, audio & backend utilities
 │   │   ├── supabaseClient.ts           # Supabase DB client & health checks
 │   │   ├── djangoApi.ts                # Django Headless CMS integration
 │   │   ├── rateLimit.ts                # Edge & API request rate-limiting
 │   │   ├── registrationBatchService.ts # Registration batch processing
+│   │   ├── typewriterAudio.ts          # Browser typewriter audio helper (import directly)
 │   │   └── utils.ts                    # ClassName & general helper functions
 │   │
 │   └── types/              # Centralized TypeScript interfaces & data contracts
 │       ├── auth.ts         # User profiles, session contracts, auth context
 │       ├── article.ts      # Articles, citations, sections, and FAQ structures
 │       ├── django.ts       # Headless CMS posts, campaigns, and podcasts
+│       ├── forms.ts        # Contact, volunteer, and partnership form payloads
+│       ├── team.ts         # Team member contracts
 │       └── index.ts        # Single export entry point
 │
 ├── supabase/               # Database definitions & setup

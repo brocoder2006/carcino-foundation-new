@@ -127,7 +127,7 @@ class Command(BaseCommand):
                     desc = doc.get("desc") or doc.get("excerpt") or ""
                     category_name = doc.get("category", "General Oncology")
                     read_time = doc.get("readTime") or doc.get("read_time") or "5 min read"
-                    cover = doc.get("cover") or doc.get("cover_image") or "/Cover.png"
+                    cover = doc.get("cover") or doc.get("cover_image") or "/images/covers/Cover.png"
                     raw_content = doc.get("content", [])
                     sections = doc.get("sections", [])
 

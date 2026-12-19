@@ -53,7 +53,7 @@ export default function ArticlesGalleryPage() {
             title: doc.title || "Untitled Article",
             readTime: doc.read_time ? doc.read_time.toUpperCase() : "5 MIN READ",
             desc: doc.excerpt || "",
-            cover: doc.cover_image || "/Cover.png",
+            cover: doc.cover_image || "/images/covers/Cover.png",
           }));
           setCmsArticles(formatted);
         }
@@ -245,7 +245,7 @@ export default function ArticlesGalleryPage() {
         <Link href="/" className="flex items-center gap-2 sm:gap-3 w-fit group cursor-pointer shrink-0" aria-label="Home">
           <div className="w-7 h-8 flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
             <img
-              src="/tcf-ribbon-clean.png"
+              src="/images/brand/tcf-ribbon-clean.png"
               alt="The Carcino Foundation"
               className="w-full h-full object-contain filter drop-shadow-[0_2px_8px_rgba(152,117,193,0.35)]"
             />

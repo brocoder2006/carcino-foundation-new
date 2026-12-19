@@ -9,7 +9,7 @@ interface ParallaxShowcaseSectionProps {
 
 const photographs = [
   {
-    src: "/1.jpeg",
+    src: "/images/showcase/1.jpeg",
     number: "01",
     title: "A quiet pause",
     detail: "Between one moment and the next",
@@ -17,7 +17,7 @@ const photographs = [
     position: "50% 48%",
   },
   {
-    src: "/2.jpg",
+    src: "/images/showcase/2.jpg",
     number: "02",
     title: "In conversation",
     detail: "Stories held in the afternoon light",
@@ -25,7 +25,7 @@ const photographs = [
     position: "50% 46%",
   },
   {
-    src: "/3.jpg",
+    src: "/images/showcase/3.jpg",
     number: "03",
     title: "The day’s work",
     detail: "Light spills into the market",
@@ -33,7 +33,7 @@ const photographs = [
     position: "50% 50%",
   },
   {
-    src: "/img.jpeg",
+    src: "/images/showcase/img.jpeg",
     number: "04",
     title: "Hope & Resilience",
     detail: "Courage held in every step",

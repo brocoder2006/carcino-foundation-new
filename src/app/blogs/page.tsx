@@ -27,7 +27,7 @@ export default function Carcinoblogssection() {
         <Link href="/" className="flex items-center gap-3 w-fit group cursor-pointer">
           <div className="w-7 h-8 flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
             <img
-              src="/tcf-ribbon-clean.png"
+              src="/images/brand/tcf-ribbon-clean.png"
               alt="The Carcino Foundation"
               className="w-full h-full object-contain filter drop-shadow-[0_2px_8px_rgba(152,117,193,0.35)]"
             />
@@ -101,7 +101,7 @@ export default function Carcinoblogssection() {
           >
             <div className="flex flex-col gap-4 w-full">
               <img
-                src="/CoverImage.png"
+                src="/images/covers/CoverImage.png"
                 className="flex flex-col items-start rounded-2xl w-full h-[180px] object-cover overflow-hidden max-w-none group-hover:scale-105 transition-transform duration-500"
                 alt="Cover Image"
               />
@@ -170,7 +170,7 @@ export default function Carcinoblogssection() {
           >
             <div className="flex flex-col gap-4 w-full">
               <img
-                src="/CoverImage(1).png"
+                src="/images/covers/CoverImage(1).png"
                 className="flex flex-col items-start rounded-2xl w-full h-[180px] object-cover overflow-hidden max-w-none group-hover:scale-105 transition-transform duration-500"
                 alt="Cover Image"
               />
@@ -239,7 +239,7 @@ export default function Carcinoblogssection() {
           >
             <div className="flex flex-col gap-4 w-full">
               <img
-                src="/CoverImage(2).png"
+                src="/images/covers/CoverImage(2).png"
                 className="flex flex-col items-start rounded-2xl w-full h-[180px] object-cover overflow-hidden max-w-none group-hover:scale-105 transition-transform duration-500"
                 alt="Cover Image"
               />
@@ -308,7 +308,7 @@ export default function Carcinoblogssection() {
           >
             <div className="flex flex-col gap-4 w-full">
               <img
-                src="/CoverImage(3).png"
+                src="/images/covers/CoverImage(3).png"
                 className="flex flex-col items-start rounded-2xl w-full h-[180px] object-cover overflow-hidden max-w-none group-hover:scale-105 transition-transform duration-500"
                 alt="Cover Image"
               />

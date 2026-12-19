@@ -59,7 +59,7 @@ export default function ArticleDetailPage({
               : "Oct 10, 2026",
             desc: doc.excerpt || "",
             author: doc.author?.username || "Carcino Research Team",
-            cover: doc.cover_image || "/Cover.png",
+            cover: doc.cover_image || "/images/covers/Cover.png",
             content: extractedContent,
           });
         }

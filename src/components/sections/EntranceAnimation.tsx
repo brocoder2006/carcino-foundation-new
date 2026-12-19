@@ -130,7 +130,7 @@ export default function EntranceAnimation({ onComplete }: EntranceAnimationProps
             <div className="logo-glow" />
             <img
               className="carcino-logo"
-              src="/carcino-logo.png"
+              src="/images/brand/carcino-logo.png"
               alt="The Carcino Foundation"
             />
           </div>

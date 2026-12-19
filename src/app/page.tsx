@@ -10,6 +10,7 @@ import {
   FounderQuoteSection,
   HappeningNow,
   PodcastSection,
+  PartnershipPage,
   ContactFormSection,
   FooterSection,
   EditorialMenuPopover,
@@ -147,7 +148,7 @@ export default function CarcinoFoundationLandingPage() {
           <div className="flex items-center gap-1.5 sm:gap-2 cursor-pointer shrink-0" onClick={scrollToTop}>
             <div className="flex items-center justify-center w-6 h-7 sm:w-7 sm:h-8 shrink-0">
               <img
-                src="/tcf-ribbon-clean.png"
+                src="/images/brand/tcf-ribbon-clean.png"
                 alt="The Carcino Foundation Ribbon Logo"
                 className="w-full h-full object-contain filter drop-shadow-[0_2px_8px_rgba(152,117,193,0.35)]"
               />
@@ -204,7 +205,7 @@ export default function CarcinoFoundationLandingPage() {
                 >
                   <div className="flex flex-col justify-center items-center w-6 h-7 sm:w-7 sm:h-7 overflow-hidden">
                     <img
-                      src="/tcf-ribbon-clean.png"
+                      src="/images/brand/tcf-ribbon-clean.png"
                       alt="The Carcino Foundation Ribbon Logo"
                       className="w-full h-full object-contain filter drop-shadow-[0_2px_8px_rgba(152,117,193,0.35)] hover:scale-105 transition-transform"
                     />
@@ -498,6 +499,8 @@ export default function CarcinoFoundationLandingPage() {
       {/* Podcast Section Just Beneath Flagship Program Section */}
       <PodcastSection isLightMode={isLightMode} />
 
+      {/* Partnership Announcement Section */}
+      <PartnershipPage />
 
       {/* Contact Form Section (Saves to Supabase & Sends Excel Mail to Owner) */}
       <ContactFormSection isLightMode={isLightMode} />

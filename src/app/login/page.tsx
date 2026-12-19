@@ -228,7 +228,7 @@ export default function LoginPage() {
         <Link href="/" className="flex items-center gap-3 w-fit group cursor-pointer">
           <div className="w-7 h-8 flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
             <img
-              src="/tcf-ribbon-clean.png"
+              src="/images/brand/tcf-ribbon-clean.png"
               alt="The Carcino Foundation"
               className="w-full h-full object-contain filter drop-shadow-[0_2px_8px_rgba(152,117,193,0.35)]"
             />

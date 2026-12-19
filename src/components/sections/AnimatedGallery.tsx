@@ -3,9 +3,9 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import heroPhoto from "./assets/gallery/finflare-venue.jpg";
-import auditoriumPhoto from "./assets/gallery/auditorium-team.jpg";
-import selfiePhoto from "./assets/gallery/team-selfie.jpg";
+import heroPhoto from "@/assets/gallery/finflare-venue.jpg";
+import auditoriumPhoto from "@/assets/gallery/auditorium-team.jpg";
+import selfiePhoto from "@/assets/gallery/team-selfie.jpg";
 import "./AnimatedGallery.css";
 
 if (typeof window !== "undefined") {

@@ -40,7 +40,7 @@ export default function PodcastSection({ isLightMode = false }: PodcastSectionPr
             code: doc.code || "TCF PODCAST",
             title: doc.title || "Untitled Episode",
             desc: doc.description || "",
-            cover: doc.cover_image || "/Cover.png",
+            cover: doc.cover_image || "/images/covers/Cover.png",
             videoUrl: doc.external_url || "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
             externalUrl: doc.external_url,
             hasPlayIcon: true,

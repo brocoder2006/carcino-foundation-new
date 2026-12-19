@@ -114,7 +114,7 @@ export const metadata: Metadata = {
     siteName: "The Carcino Foundation",
     images: [
       {
-        url: "/tcf-ribbon-clean.png",
+        url: "/images/brand/tcf-ribbon-clean.png",
         width: 1200,
         height: 630,
         alt: "The Carcino Foundation",
@@ -126,7 +126,7 @@ export const metadata: Metadata = {
     title: "The Carcino Foundation",
     description: "Breaking Down Cancer for Everyone.",
     creator: "@carcinoofficial",
-    images: ["/tcf-ribbon-clean.png"],
+    images: ["/images/brand/tcf-ribbon-clean.png"],
   },
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,

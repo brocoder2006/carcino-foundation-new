@@ -23,7 +23,7 @@ export default function FeaturesSection({ isLightMode = false }: FeaturesSection
       badge: "TCF TRUSTED CARE",
       title: "Compassionate Support",
       desc: "Connect directly with verified clinical experts and oncology networks specializing in carcinoid care.",
-      img: "/CoverImage.png",
+      img: "/images/covers/CoverImage.png",
       icon: (
         <svg
           width="16"
@@ -47,7 +47,7 @@ export default function FeaturesSection({ isLightMode = false }: FeaturesSection
       badge: "TCF TREATMENT NAV",
       title: "Diagnosis Guidance",
       desc: "A step-by-step, interactive navigator designed to demystify the critical first 30 days after your diagnosis.",
-      img: "/CoverImage(1).png",
+      img: "/images/covers/CoverImage(1).png",
       icon: (
         <svg
           width="16"
@@ -78,7 +78,7 @@ export default function FeaturesSection({ isLightMode = false }: FeaturesSection
       badge: "TCF CONNECTION",
       title: "Community Spaces",
       desc: "Join safe, moderated peer discussion groups to share experiences with patients and caregivers who understand.",
-      img: "/CoverImage(2).png",
+      img: "/images/covers/CoverImage(2).png",
       icon: (
         <svg
           width="16"
@@ -102,7 +102,7 @@ export default function FeaturesSection({ isLightMode = false }: FeaturesSection
       badge: "TCF VOICES",
       title: "Survivor Stories",
       desc: "Explore a curated collection of deep-dive interviews detailing real paths through survivorship and recovery.",
-      img: "/CoverImage(3).png",
+      img: "/images/covers/CoverImage(3).png",
       icon: (
         <svg
           width="16"
